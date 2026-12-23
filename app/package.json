@@ -1,0 +1,10 @@
+{
+  "name": "routepatches",
+  "private": true,
+  "version": "1.0.0",
+  "description": "RoutePatches: free 3D network-rack documentation. The website's source lives in ./site.",
+  "scripts": {
+    "postinstall": "npm --prefix site install",
+    "build": "npm --prefix site run build"
+  }
+}
